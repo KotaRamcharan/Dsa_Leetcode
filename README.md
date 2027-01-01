@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0219-contains-duplicate-ii) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0066-plus-one) |
 | [0172-factorial-trailing-zeroes](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0204-count-primes) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Charankota89/Dsa_Leetcode/tree/master/0022-generate-parentheses) |
